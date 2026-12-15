@@ -77,10 +77,17 @@
                     </div>
 
                     <div class="contact-field full">
-                        <label for="contactPhone">Phone number <span>(optional)</span></label>
-                        <input id="contactPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"
+                        <label for="contactPhone">Phone number</label>
+                        <input id="contactPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required
                                placeholder="+1 555 123 4567" aria-describedby="contactPhoneError">
                         <p class="field-error" id="contactPhoneError" hidden></p>
+                    </div>
+
+                    <div class="contact-field full">
+                        <label for="contactAddress">Address</label>
+                        <input id="contactAddress" name="address" type="text" required autocomplete="street-address"
+                               placeholder="Street, city, postal code, country" aria-describedby="contactAddressError">
+                        <p class="field-error" id="contactAddressError" hidden></p>
                     </div>
 
                     <div class="contact-field full">
