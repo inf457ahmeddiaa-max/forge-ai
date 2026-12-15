@@ -77,6 +77,13 @@
                     </div>
 
                     <div class="contact-field full">
+                        <label for="contactPhone">Phone number <span>(optional)</span></label>
+                        <input id="contactPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"
+                               placeholder="+1 555 123 4567" aria-describedby="contactPhoneError">
+                        <p class="field-error" id="contactPhoneError" hidden></p>
+                    </div>
+
+                    <div class="contact-field full">
                         <label for="contactSubject">Subject</label>
                         <input id="contactSubject" name="subject" type="text" required autocomplete="off"
                                placeholder="What is this about?" aria-describedby="contactSubjectError">
