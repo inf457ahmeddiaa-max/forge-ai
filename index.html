@@ -40,6 +40,8 @@
       <a href="#directory">Directory</a>
       <a href="#compare">Compare</a>
       <a href="#trending">Trending</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
       <a href="about.html" class="about-button">
     About Us →
 </a>
@@ -71,6 +73,8 @@
     <a href="#compare"><span>03</span>Compare</a>
     <a href="#favorites"><span>04</span>Favorites</a>
     <a href="#trending"><span>05</span>Trending</a>
+    <a href="gallery.html"><span>06</span>Gallery</a>
+    <a href="contact.html"><span>07</span>Contact</a>
   </nav>
   <div class="mobile-nav-foot">
     <a class="btn btn-primary" href="#finder">Find your AI <span aria-hidden="true">↗</span></a>
@@ -176,16 +180,17 @@
           <p class="section-note">Search by name, category or what you want to make. Results update as you type — no page reloads, no guesswork.</p>
         </div>
         <div class="search-interactive">
+          <label class="field-label" for="smartSearch">Search AI tools</label>
           <form class="search-bar" id="smartSearchForm" role="search">
             <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-            <input type="search" id="smartSearch" placeholder="Try “generate a cinematic video”…" autocomplete="off" aria-label="Search AI tools" aria-controls="searchResults" aria-expanded="false">
+            <input type="search" id="smartSearch" placeholder="Try “generate a cinematic video”…" autocomplete="off" aria-controls="searchResults">
             <kbd aria-hidden="true">/</kbd>
             <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" hidden>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
             </button>
           </form>
           <div class="search-results" id="searchResults" hidden></div>
-          <div class="quick-searches" aria-label="Suggested searches">
+          <div class="quick-searches" role="group" aria-label="Suggested searches">
             <span class="quick-label">Try</span>
             <button type="button" data-search-chip="write code">write code</button>
             <button type="button" data-search-chip="generate images">generate images</button>
@@ -260,20 +265,21 @@
       <div class="directory-toolbar" data-reveal>
         <div class="filter-chips" id="filterChips" role="group" aria-label="Filter by category"></div>
         <div class="toolbar-right">
-          <label class="directory-search">
+          <div class="directory-search">
+            <label class="field-prefix" for="directorySearch">Search</label>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-            <input type="search" id="directorySearch" placeholder="Search tools…" autocomplete="off" aria-label="Search tools in the directory">
-          </label>
-          <label class="sort-control">
-            <span>Sort</span>
-            <select id="sortSelect" aria-label="Sort tools">
+            <input type="search" id="directorySearch" placeholder="Search tools…" autocomplete="off">
+          </div>
+          <div class="sort-control">
+            <label class="field-prefix" for="sortSelect">Sort</label>
+            <select id="sortSelect">
               <option value="az">A–Z</option>
               <option value="za">Z–A</option>
               <option value="category">Category</option>
               <option value="pricing">Pricing</option>
             </select>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </label>
+          </div>
         </div>
       </div>
 
@@ -367,14 +373,14 @@
         <span class="brand-text">FORGE AI<span>Intelligence, directed.</span></span>
       </a>
       <p class="footer-blurb">An independent, curated guide to the AI tools shaping how we create, build and think.</p>
+      <label class="newsletter-label" for="newsletterEmail">Email address</label>
       <form class="newsletter" id="newsletterForm" novalidate>
-        <label class="sr-only" for="newsletterEmail">Email address</label>
-        <input type="email" id="newsletterEmail" placeholder="Your email address" autocomplete="email">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" autocomplete="email" required aria-describedby="newsletterNote">
         <button class="newsletter-btn" type="submit" aria-label="Subscribe on this device">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </button>
       </form>
-      <p class="newsletter-note">One thoughtful email a month. Saved locally for this demo.</p>
+      <p class="newsletter-note" id="newsletterNote">One thoughtful email a month. Saved locally for this demo.</p>
     </div>
     <div class="footer-col">
       <h3>Explore</h3>
@@ -398,6 +404,7 @@
       <button type="button" data-info="pricing">Pricing labels</button>
       <button type="button" data-info="suggest">Suggest a tool</button>
       <button type="button" data-info="about">About FORGE AI</button>
+      <a href="contact.html">Contact</a>
     </div>
   </div>
   <div class="wrap footer-bottom">

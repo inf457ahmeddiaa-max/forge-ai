@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080a0b">
+    <meta name="description" content="Contact FORGE AI with questions, tool suggestions or collaboration ideas. The contact form is a front-end demo and does not send messages.">
+    <title>Contact | FORGE AI</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080a0b'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f36b32' font-family='Georgia,serif'%3E%CF%9F%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header contact-header">
+        <a href="index.html" class="logo">FORGE<span> AI</span></a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-hero contact-hero">
+            <p class="about-tag">CONTACT</p>
+
+            <h1>
+                Let's build<br>
+                <span>something together.</span>
+            </h1>
+
+            <p class="about-intro">
+                Questions about a tool, a suggestion for the directory, or
+                an idea for a collaboration? Send a note and tell us what
+                you have in mind.
+            </p>
+        </section>
+
+        <section class="contact-section" aria-labelledby="contactHeading">
+            <div class="contact-panel">
+                <div class="contact-info">
+                    <p class="section-label">Get in touch</p>
+                    <h2 id="contactHeading">Tell us what's on your mind.</h2>
+                    <p>We read every note. Useful details help us point you in the right direction.</p>
+
+                    <ul class="contact-points">
+                        <li>Tool suggestions and corrections</li>
+                        <li>Directory partnerships and collaborations</li>
+                        <li>Questions about how we curate</li>
+                    </ul>
+
+                    <p class="contact-demo-note" id="contactDemoNote">
+                        This contact form is a front-end demo. It validates
+                        your message in the browser but does not send or
+                        store it.
+                    </p>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate aria-describedby="contactDemoNote">
+                    <div class="contact-field">
+                        <label for="contactName">Name</label>
+                        <input id="contactName" name="name" type="text" required autocomplete="name"
+                               placeholder="Your name" aria-describedby="contactNameError">
+                        <p class="field-error" id="contactNameError" hidden></p>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contactEmail">Email</label>
+                        <input id="contactEmail" name="email" type="email" required autocomplete="email"
+                               placeholder="you@example.com" aria-describedby="contactEmailError">
+                        <p class="field-error" id="contactEmailError" hidden></p>
+                    </div>
+
+                    <div class="contact-field full">
+                        <label for="contactSubject">Subject</label>
+                        <input id="contactSubject" name="subject" type="text" required autocomplete="off"
+                               placeholder="What is this about?" aria-describedby="contactSubjectError">
+                        <p class="field-error" id="contactSubjectError" hidden></p>
+                    </div>
+
+                    <div class="contact-field full">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="message" required rows="6"
+                                  placeholder="Tell us a little about what you have in mind…"
+                                  aria-describedby="contactMessageError"></textarea>
+                        <p class="field-error" id="contactMessageError" hidden></p>
+                    </div>
+
+                    <div class="contact-actions">
+                        <button class="btn btn-primary" type="submit">Send message</button>
+                        <p class="contact-form-note">Demo only — no message is sent or stored.</p>
+                    </div>
+                </form>
+
+                <div class="contact-confirmation" id="contactConfirmation" role="status" tabindex="-1" hidden>
+                    <span class="contact-check" aria-hidden="true">i</span>
+                    <h2>Your message was not sent.</h2>
+                    <p>
+                        Thanks for trying the contact form. This is a
+                        front-end demo: your details were validated locally
+                        but were not transmitted or stored. Connect the form
+                        to a backend or form service to deliver messages for
+                        real.
+                    </p>
+                    <button class="btn btn-ghost" id="contactReset" type="button">Write another message</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 FORGE AI. All rights reserved.</p>
+    </footer>
+
+    <script src="js/contact.js" defer></script>
+</body>
+</html>
