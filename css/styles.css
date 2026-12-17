@@ -3736,6 +3736,11 @@ body.page-ready .page-loader { opacity: 0; visibility: hidden; }
   font-size: clamp(42px, 6vw, 72px);
   margin: 15px 0;
 }
+.gallery-heading h2 {
+  color: #fff;
+  font-size: clamp(42px, 6vw, 72px);
+  margin: 15px 0;
+}
 
 .gallery-heading h1 span {
   color: #F36B32;
